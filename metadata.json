@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Single-page Weather Intelligence app featuring Open-Meteo forecasts, 7-day interactive temperature charts, and daily activity recommendations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
